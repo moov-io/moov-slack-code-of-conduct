@@ -1,6 +1,5 @@
 # Moov Slack Code of Conduct
 The code of conduct for participating in the Moov slack community
-===========================
 
 Welcome!
 --------
@@ -13,16 +12,16 @@ The current admins are:
 
 We want this to be a fun, pleasant, and harassment-free experience for everyone, regardless of gender, gender identity and expression, sexual orientation, disability, physical appearance, body size, race, or religion. We do not tolerate harassment of participants in any form. Participants asked to stop any harassing behavior are expected to comply immediately or risk expulsion from this slack.
 
-Guiding Principal:
+Guiding Principle:
 --------------------
 **Give First**
-Popularized by [Brad Feld](https://twitter.com/bfeld) in his book [Startup communities](https://www.amazon.com/Startup-Communities-Building-Entrepreneurial-Ecosystem/dp/1531886035), "Give First" means giving value without the expectation of return. To learn more about the philosiphy listen to [Brad's explanation](https://www.techstars.com/the-line/podcasts/what-is-give-first).
+Popularized by [Brad Feld](https://twitter.com/bfeld) in his book [Startup Communities](https://www.amazon.com/Startup-Communities-Building-Entrepreneurial-Ecosystem/dp/1531886035), "Give First" means giving value without the expectation of return. To learn more about the philosophy, read [Brad's explanation](https://feld.com/archives/2020/10/definition-of-givefirst/).
 
 
 Sales and Marketing:
 -----------------
 
-**Any attempts to use this community as a sales channel are strictly prohibited**. This is especially true when it comes to DM's. In the rare instance that someone publicly asks for reccomendations for products or services it is acceptable to reply with a link to you product. The Moov Financial, Inc. organization does not use this community as a sales channel and we hold our sales people to these same standards. Please focus your time and effort in this community on adding value without the expectation of return in other words, Give First.
+**Any attempts to use this community as a sales channel are strictly prohibited**. This is especially true when it comes to DMs. In the rare instance that someone publicly asks for recommendations for products or services it is acceptable to reply with a link to your product. The Moov Financial, Inc. organization does not use this community as a sales channel and we hold our sales people to these same standards. Please focus your time and effort in this community on adding value without the expectation of return in other words, Give First.
 
 Logs and Records:
 -----------------
@@ -34,13 +33,13 @@ Message Retention:
 
 Because this is a free slack account, we have restricted scrollback, but Slack--the company--retains complete logs of all channels and direct messages back to the creation of Moov. Slack is a U.S. company and therefore subject to subpoenas from U.S. courts. Our logs may be subject to subpoena and could become public as part of legal proceedings.
 
-Here's a link to [Slacks privacy policy](https://slack.com/trust/privacy/privacy-policy)
+Here's a link to [Slack's privacy policy](https://slack.com/trust/privacy/privacy-policy)
 
 
 Off Topic Discussion:
 ------------------
 
-The Moov community reserves the right to remove any discussion that does not directly pertain to the financial industry, fintech, or banking more broadly. This is a professional community focused on solving low level financial technical problems. While we do maintian small off topic channels like #food, #healthyliving, and #pets the topics discussed in these channels should remain relevant to their respective topics. If you're found to be consistently starting off topic discussions in the community you will be asked to leave.
+The Moov community reserves the right to remove any discussion that does not directly pertain to the financial industry, fintech, or banking more broadly. This is a professional community focused on solving low level financial technical problems. While we do maintain small off topic channels like #food, #healthyliving, and #pets the topics discussed in these channels should remain relevant to their respective topics. If you're found to be consistently starting off topic discussions in the community you will be asked to leave.
 
 
 Harassment:
@@ -80,4 +79,4 @@ Credits and License:
 
 _[This work is available to you to use, publish, and modify under the terms of the [Creative Commons Attribution License](https://creativecommons.org/licenses/by/4.0/). Please keep the paragraph below attached to your final version.]_
 
-This code of conduct is based on Annalee Flower Horne's [Sample Slack Code of Conduct](https://gist.github.com/annalee/2cddeff11357c3a8a613583ebca4dc17), which is in turn based on Geek Feminism's [Community Anti-Harassment Policy](http://geekfeminism.wikia.com/wiki/Community_anti-harassment/Policy). We have adapted the Sample Slack Code of Conduct for our own use under the terms of the [Creative Commons Attribution License](https://creativecommons.org/licenses/by/4.0/).
+This code of conduct is based on Annalee Flower Horne's [Sample Slack Code of Conduct](https://gist.github.com/annalee/2cddeff11357c3a8a613583ebca4dc17), which is in turn based on Geek Feminism's [Community Anti-Harassment Policy](https://geekfeminism.fandom.com/wiki/Community_anti-harassment/Policy). We have adapted the Sample Slack Code of Conduct for our own use under the terms of the [Creative Commons Attribution License](https://creativecommons.org/licenses/by/4.0/).
