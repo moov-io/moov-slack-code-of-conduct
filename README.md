@@ -7,8 +7,8 @@ Welcome!
 The Moov slack community exists to support the development of open source implementations of financial protocols. Spearheaded by the Moov Financial organization and supported by developers in companies around the world, the Moov project is focused on open collaboration. Having already seen billions of transactions run through them, the Moov open source libraries are a battle tested resource for building next generation financial products.
 
 The current admins are:
-* @WadeArnold
-* @AdamShannon
+* `@Wade - moov`
+* `@adam - Moov`
 
 We want this to be a fun, pleasant, and harassment-free experience for everyone, regardless of gender, gender identity and expression, sexual orientation, disability, physical appearance, body size, race, or religion. We do not tolerate harassment of participants in any form. Participants asked to stop any harassing behavior are expected to comply immediately or risk expulsion from this slack.
 
@@ -63,7 +63,7 @@ Harassment includes:
 Reporting:
 ---------
 
-If you are being harassed, notice that someone else is being harassed, or have any other concerns, please send a direct message (DM) to one of the workspace admins, or send an email to oss@moov.io. The workspace admins are @WadeArnold and @AdamShannon, and they are the only admins. If your report is about an admin, send it to the other admin. If your report is about @AdamShannon, you can email Wade Arnold at wade@wadearnold.com or the oss@moov.io list. They'll respond as promptly as they can.
+If you are being harassed, notice that someone else is being harassed, or have any other concerns, please send a direct message (DM) to one of the workspace admins, or send an email to oss@moov.io. The workspace admins are `@Wade A - moov` and `@adam - Moov`, and they are the only admins. If your report is about an admin, send it to the other admin. You can email Wade Arnold at `wade@moov.io` or the `oss@moov.io` list. They'll respond as promptly as they can.
 
 We will respect confidentiality requests for the purpose of protecting victims of abuse. At our discretion, we may publicly name a person about whom we’ve received harassment complaints, or privately warn third parties about them. We will not name harassment victims without their affirmative consent.
 
