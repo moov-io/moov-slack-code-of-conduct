@@ -31,7 +31,7 @@ Logs and Records:
 Message Retention:
 ------------------
 
-Slack does not necessarily keep the full message history of this workspace. How long you can see messages and files, and how long Slack keeps them, depends on the Slack plan and on the retention settings of the workspace. Do not rely on old messages or files being available later. Slack is a U.S. company and therefore subject to subpoenas from U.S. courts. Messages and files that Slack keeps may be subject to subpoena and could become public as part of legal proceedings.
+The Moov OSS Slack is on Slack's free plan. The free plan shows the last 90 days of message history, and Slack deletes messages older than one year. Do not rely on old messages or files being available later. Slack is a U.S. company and therefore subject to subpoenas from U.S. courts. Messages and files that Slack keeps may be subject to subpoena and could become public as part of legal proceedings.
 
 Here's a link to [Slack's privacy policy](https://slack.com/trust/privacy/privacy-policy)
 
@@ -63,7 +63,7 @@ Harassment includes:
 Reporting:
 ---------
 
-If you are being harassed, notice that someone else is being harassed, or have any other concerns, please send a direct message (DM) to one of the workspace admins listed above. If your report is about an admin, send it to the other admin. They'll respond as promptly as they can.
+If you are being harassed, notice that someone else is being harassed, or have any other concerns, please send a direct message (DM) to one of the workspace admins, or send an email to oss@moov.io. The workspace admins are @WadeArnold and @AdamShannon, and they are the only admins. If your report is about an admin, send it to the other admin. They'll respond as promptly as they can.
 
 We will respect confidentiality requests for the purpose of protecting victims of abuse. At our discretion, we may publicly name a person about whom we’ve received harassment complaints, or privately warn third parties about them. We will not name harassment victims without their affirmative consent.
 
