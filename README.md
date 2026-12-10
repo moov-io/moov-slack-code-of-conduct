@@ -63,7 +63,7 @@ Harassment includes:
 Reporting:
 ---------
 
-If you are being harassed, notice that someone else is being harassed, or have any other concerns, please send a direct message (DM) to one of the workspace admins, or send an email to oss@moov.io. The workspace admins are @WadeArnold and @AdamShannon, and they are the only admins. If your report is about an admin, send it to the other admin. They'll respond as promptly as they can.
+If you are being harassed, notice that someone else is being harassed, or have any other concerns, please send a direct message (DM) to one of the workspace admins, or send an email to oss@moov.io. The workspace admins are @WadeArnold and @AdamShannon, and they are the only admins. If your report is about an admin, send it to the other admin. If your report is about @AdamShannon, you can email Wade Arnold at wade@wadearnold.com or the oss@moov.io list. They'll respond as promptly as they can.
 
 We will respect confidentiality requests for the purpose of protecting victims of abuse. At our discretion, we may publicly name a person about whom we’ve received harassment complaints, or privately warn third parties about them. We will not name harassment victims without their affirmative consent.
 
